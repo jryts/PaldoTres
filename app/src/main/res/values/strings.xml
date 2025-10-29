@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">paldotres</string>
+    <string name="app_name_lck3">LCK3</string>
+    <string name="login_activity_title">LOG IN</string>
+    <string name="bet_activity_title">LCK3 BETTING</string>
+    <string name="tally_sheet_activity_title">TALLY SHEET</string>
+    <string name="dashboard_activity_title">LCK3</string>
+    <string name="enter_password">PIN</string>
+    <string name="enter_agent_id">User ID</string>
+    <string name="game_no">Game No.: </string>
+    <string name="label_log_in">Log In</string>
+    <string name="cancel">Cancel</string>
+    <string name="bet_no">BET:</string>
+    <string name="bet_amount">AMOUNT:</string>
+    <string name="label_default_decimal_value">0.00</string>
+    <string name="bet_mode">MODE:</string>
+    <string name="single">Straight</string>
+    <string name="rumble">Rumble</string>
+    <string name="add_to_list">Add</string>
+    <string name="submit">Save</string>
+    <string name="close">Close</string>
+    <string name="exit">Exit</string>
+    <string name="confirm_exit_application">Confirm exit application?</string>
+    <string name="bet_online">Bet</string>
+    <string name="view_tally_sheet">Tally Sheet</string>
+    <string name="tally_sheet">TALLY SHEET</string>
+    <string name="total_amount">Total Amount:</string>
+    <string name="refresh">Refresh</string>
+    <string name="select_game_no">SELECT GAME:</string>
+    <string name="letter_s">S</string>
+    <string name="letter_r">R</string>
+    <string name="clear_list">Clear</string>
+    <string name="sign_out">Log Out</string>
+    <string name="default_two_decimal_zero">0.00</string>
+    <string name="agent_id">Agent ID: </string>
+    <string name="draw_no">DRAW: </string>
+
+    <string name="label_action_bar_bet">BET</string>
+    <string name="label_action_bar_dashboard">MAIN MENU</string>
+    <string name="label_action_bar_select_game_no">SELECT GAME</string>
+    <string name="label_action_bar_login">LOGIN</string>
+    <string name="label_action_bar_tally_sheet">TALLY SHEET</string>
+
+    <string name="label_next">Next</string>
+    <string name="label_back">Back</string>
+    <string name="label_login">LOG IN</string>
+    <string name="loading">Loading...</string>
+
+    <string-array name="array_draw_no">
+        <item>All</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
+
+    <string-array name="array_zero_to_ten">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+    </string-array>
+    <string-array name="array_zero_to_nine">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+    </string-array>
+    <string-array name="array_one_to_ten">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+    </string-array>
+    <string-array name="array_game_no">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
+</resources>

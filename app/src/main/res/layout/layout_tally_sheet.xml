@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/tallysheet_layout_linearlayout_id"
+    android:orientation="horizontal" >
+
+    <TextView
+        android:id="@+id/tallysheet_layout_textview_bet_no"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:gravity="center"
+        android:textAppearance="?android:attr/textAppearanceSmall"  />
+
+    <TextView
+        android:id="@+id/tallysheet_layout_textview_bet_amount"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:gravity="center"
+        android:textAppearance="?android:attr/textAppearanceSmall"   />
+    <TextView
+        android:id="@+id/tallysheet_layout_textview_bet_type"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_weight="2"
+        android:textAppearance="?android:attr/textAppearanceSmall"  />
+
+    <TextView
+        android:id="@+id/tallysheet_layout_textview_draw_date"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_weight="3"
+        android:textAppearance="?android:attr/textAppearanceSmall"  />
+
+    <TextView
+        android:id="@+id/tallysheet_layout_textview_draw_no"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_weight="2"
+        android:textAppearance="?android:attr/textAppearanceSmall"  />
+
+    <TextView
+        android:id="@+id/tallysheet_layout_textview_confirmation_no"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_weight="3.5"
+        android:textAppearance="?android:attr/textAppearanceSmall"  />
+</LinearLayout>
