@@ -748,6 +748,12 @@ public class BetActivity extends AppCompatActivity {
         @SuppressLint("SimpleDateFormat") String drawDate = new SimpleDateFormat("yyyy-MM-dd").format(new Date());
         String refNo = listBackgroundData.get(0).split("@")[7];
         String drawTime = ""; // listBackgroundData.get(0).split("@")[8].replace("1","2PM").replace("2","5PM").replace("3","9PM");
+        switch (listBackgroundData.get(0).split("@")[8]) {
+            case "1": drawTime = "2PM"; break;
+            case "2": drawTime = "5PM"; break;
+            case "3": drawTime = "9PM"; break;
+            default:  break;
+        }
         String mode = "";
         String totalAmount = "";
         double amount = 0;
@@ -759,12 +765,12 @@ public class BetActivity extends AppCompatActivity {
                 cashierCode = betList[5];
                 drawDate = betList[6];
 //                refNo = betList[7];
-                switch (betList[8]) {
-                    case "1": drawTime = "2PM"; break;
-                    case "2": drawTime = "5PM"; break;
-                    case "3": drawTime = "9PM"; break;
-                    default:  break;
-                }
+//                switch (betList[8]) {
+//                    case "1": drawTime = "2PM"; break;
+//                    case "2": drawTime = "5PM"; break;
+//                    case "3": drawTime = "9PM"; break;
+//                    default:  break;
+//                }
                 amount = amount + Double.parseDouble(betList[3]);
                 //combinations and each amount to be individually
                 combinationAmount.add(String.format("%s  - %s", betList[0], betList[3] + (mode.equals("R") ?mode:"")) );
